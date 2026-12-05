@@ -18,4 +18,4 @@ create policy "admin analysis" on ai_analysis for all using(is_admin()) with che
 create policy "admin read logs" on admin_logs for select using(is_admin());
 create policy "admin write logs" on admin_logs for insert with check(is_admin() and admin_id=auth.uid());
 -- Jadikan diri sendiri admin (setelah login Google pertama):
--- update public.profiles set role='admin' where email='EMAIL_KAMU@gmail.com';
+-- update public.profiles set role='admin' where email='bacotcau1@gmail.com';
